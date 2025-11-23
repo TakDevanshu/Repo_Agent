@@ -1,0 +1,6 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct",
+  "embeddings": "all-MiniLM-L6-v2",
+  "chunk_size": 500,
+  "overlap": 150
+}

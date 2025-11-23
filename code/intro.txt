@@ -1,0 +1,2 @@
+This project is a documentation question-answering agent built using FastAPI, Sentence Transformers, ChromaDB, and a local LLM.
+The agent can answer questions about the codebase using retrieval-augmented generation.
